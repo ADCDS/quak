@@ -24,12 +24,12 @@ classifiers = [
 ]
 requires-python = ">=3.11"
 dependencies = [
-  "bleak>=0.22,<2",
+  "bleak>=0.22,<4",
   "dbus-fast>=2.0; sys_platform == 'linux'",
 ]
 
 [project.optional-dependencies]
-gui = ["flet[all]==1.1.0", "flet-video==1.1.0"]
+gui = ["flet[all]==1.1.4", "flet-video==1.1.4"]
 # GUI end-to-end driver (Chrome DevTools protocol)
 e2e = ["websockets>=13"]
 # Test-only: GoPro's SDK, used to cross-check our protobuf bytes. Never imported at runtime.
